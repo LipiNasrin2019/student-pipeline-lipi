@@ -1,0 +1,5 @@
+sso_profile        = "aws-dataengineer-lipi"
+bucket_name        = "student-data-pipeline-new-lipi"
+api_base_url       = "http://35.179.174.64:5000"
+notification_email = "lipi.nasreen@informationtechconsultants.co.uk"
+project_name       = "student-pipeline-NEW-lipi"
